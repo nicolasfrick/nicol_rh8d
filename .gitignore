@@ -1,0 +1,38 @@
+*.code-workspace
+*.mp4
+*.pyc
+inventor/lockfile.lck
+*.code-workspace
+.vscode
+*log
+datasets/detection/keypoint/detections
+datasets/detection/keypoint/joined
+datasets/detection/keypoint/post_processed
+datasets/detection/keypoint/train
+optuna_study.db
+
+
+# proprietary RH8D model, see README "Robot model (URDF)"
+urdf/rh8d.urdf
+
+# proprietary Seed Robotics RH8D CAD (imported parts, assemblies, drawings, renders) - local only
+inventor/palm.ipt
+inventor/palm.stl
+inventor/tip.ipt
+inventor/tip.iam
+inventor/*r_rh8d*
+inventor/phalanx.iam
+inventor/phalanx_plate.iam
+inventor/phalanx_plate.ipn
+inventor/thumb_plate.iam
+inventor/tip_plate.iam
+inventor/palm_plate.iam
+inventor/img/r_rh8d*
+inventor/img/rh8d.jpg
+inventor/img/phalanx_plate*
+inventor/img/hand_base_marker*
+inventor/img/View*
+**/OldVersions/
+# third-party datasheets - local only
+atxmega_qenc/doc/*.pdf
+inventor/Intel_D400_Series_Datasheet.pdf

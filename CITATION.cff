@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use this software or the RH8D dataset, please cite them as below."
+title: "nicol_rh8d: Marker-based joint angle detection and dataset recording for the Seed Robotics RH8D hand on NICOL"
+type: software
+authors:
+  - family-names: Frick
+    given-names: Nicolas
+    affiliation: "Universität Hamburg"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/nicolasfrick/nicol_rh8d"
+license: MIT
+date-released: "2024-11-18"
+version: "1.0.0"
+keywords:
+  - robotics
+  - robotic hand
+  - tendon-driven hand
+  - joint angle estimation
+  - AprilTag
+  - ROS
+  - computer vision
+preferred-citation:
+  type: data
+  title: "RH8D Joint Angle Dataset: Multi-View RGB-D Images, TF Poses and Marker-Based Joint Angles of a Tendon-Driven Robotic Hand"
+  authors:
+    - family-names: Frick
+      given-names: Nicolas
+      affiliation: "Universität Hamburg"
+      # orcid: "https://orcid.org/0000-0000-0000-0000"
+  publisher:
+    name: Zenodo
+  year: 2024
+  version: "1.0.0"
+  doi: "10.5281/zenodo.14208286"
+  url: "https://doi.org/10.5281/zenodo.14208286"
+  license: CC-BY-4.0
+references:
+  - type: article
+    title: "NICOL: A Neuro-Inspired Collaborative Semi-Humanoid Robot That Bridges Social Interaction and Reliable Manipulation"
+    authors:
+      - family-names: Kerzel
+        given-names: Matthias
+      - family-names: Allgeuer
+        given-names: Philipp
+      - family-names: Strahl
+        given-names: Erik
+      - family-names: Frick
+        given-names: Nicolas
+      - family-names: Habekost
+        given-names: Jan-Gerrit
+      - family-names: Eppe
+        given-names: Manfred
+      - family-names: Wermter
+        given-names: Stefan
+    journal: "IEEE Access"
+    volume: 11
+    start: 123531
+    end: 123542
+    year: 2023
+    doi: "10.1109/ACCESS.2023.3329370"
